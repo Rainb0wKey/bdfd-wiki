@@ -69,5 +69,5 @@ Server Name: $serverData[;name]
   bot: true
   verified: true
   content: |
-    Server Name: BDFD Support
+    Server Name: Bot Designer for Discord Official Server
 ```
