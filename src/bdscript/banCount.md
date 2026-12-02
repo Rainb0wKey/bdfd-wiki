@@ -9,6 +9,10 @@ This count is updated at most once every 30 seconds.
 The maximum number of banned users that can be returned is 10,000.
 ```
 
+```admonish warning title="Permissions"
+Required permissions that the bot must have for this function to work properly: "Ban Members"
+```
+
 ## Syntax
 ```
 $banCount
