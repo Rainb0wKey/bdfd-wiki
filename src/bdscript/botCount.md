@@ -30,3 +30,16 @@ Bots on this server: $botCount
   content: |
     Bots on this server: 12
 ```
+
+~~~admonish tip title="Solution for big servers"
+
+```
+$nomention
+Bots on this server: $try $botCount $catch 🤷‍♂️ Unknown $endtry
+```
+
+How [`$try`](./try.md), [`$catch`](/catch.md) and [`$endtry`](./endtry.md) works?
+
+~~~
+
+
