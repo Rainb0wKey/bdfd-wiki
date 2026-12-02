@@ -35,6 +35,15 @@ Reaction count: $reactionCount[$channelID;$message;❤️]
   username: RainbowKey
   color: "#E67E22"
   content: |
+    Message ID: 1577787543427088542
+  reactions:
+    - emoji: https://upload.wikimedia.org/wikipedia/commons/7/70/Symbolic_Love_Heart.png
+      count: 14
+      reacted: true
+- user_id: 803569638084313098
+  username: RainbowKey
+  color: "#E67E22"
+  content: |
     !example 1577787543427088542
 - user_id: 1009018156494368798
   username: BDFD Support
