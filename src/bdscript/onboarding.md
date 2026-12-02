@@ -47,7 +47,7 @@ $onboarding[Property;(Prompt index;Separator)]
 ## Example
 ```
 $nomention
-Onboarding enabled: $onboarding[enabled]
+Onboarding enabled?: $onboarding[enabled]
 Total prompts: $onboarding[promptCount]
 First prompt options: $onboarding[optionTitles;1]
 ```
@@ -64,7 +64,7 @@ First prompt options: $onboarding[optionTitles;1]
   bot: true
   verified: true
   content: |
-    Onboarding enabled: true
+    Onboarding enabled?: true
     Total prompts: 2
     First prompt options: Announcements, Events, Gaming
 ```
