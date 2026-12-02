@@ -275,6 +275,7 @@
         - [$boostCount](./bdscript/boostCount.md)
         - [$boostCount[]](./bdscript/boostCountComplex.md)
         - [$boostLevel](./bdscript/boostLevel.md)
+        - [$findGuild](./bdscript/findGuild.md)
         - [$getInviteInfo](./bdscript/getInviteInfo.md)
         - [$getServerInvite](./bdscript/getServerInvite.md)
         - [$getServerInvite[]](./bdscript/getServerInviteComplex.md)
