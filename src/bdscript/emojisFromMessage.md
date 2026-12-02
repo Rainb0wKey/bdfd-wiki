@@ -21,14 +21,14 @@ Found emojis: $emojisFromMessage[$message]
   username: RainbowKey
   color: "#E67E22"
   content: |
-    !example Hello 👋 world 🌍!
+    !example Hello 👋 world 🌍! Custom emoji -> <e:https://avatars.githubusercontent.com/u/63750675>
 - user_id: 1009018156494368798
   username: BDFD Support
   color: "#378afa"
   bot: true
   verified: true
   content: |
-    Found emojis: 👋, 🌍
+    Found emojis: 👋, 🌍, <e:https://avatars.githubusercontent.com/u/63750675>
 ```
 
 ```admonish question title="What is this?"
