@@ -195,24 +195,39 @@
                 <h1 id="getinviteinfo"><a class="header" href="#getinviteinfo">$getInviteInfo</a></h1>
 <p>Returns information about the provided invite code.</p>
 <h2 id="syntax"><a class="header" href="#syntax">Syntax</a></h2>
-<pre><code>$getInviteInfo[Invite code;Invite property]
+<pre><code>$getInviteInfo[Invite;Invite property]
 </code></pre>
 <h3 id="parameters"><a class="header" href="#parameters">Parameters</a></h3>
 <ul>
-<li><code>Invite code</code> <code>(Type: String || Flag: Required)</code>: The invite code to get info about.</li>
-<li><code>Invite property</code> <code>(Type: Enum || Flag: Required)</code>: The information to get about this invite. Invite properties:
+<li><code>Invite</code> <code>(Type: String || Flag: Required)</code>: The invite code or full invite URL to get information about.</li>
+<li><code>Invite property</code> <code>(Type: Enum || Flag: Required)</code>: The information to get about this invite. Invite properties:</li>
+</ul>
+<div id="admonition-available-properties" class="admonition admonish-info" role="note" aria-labelledby="admonition-available-properties-title">
+<div class="admonition-title">
+<div id="admonition-available-properties-title">
+<p>Available Properties</p>
+</div>
+<a class="admonition-anchor-link" href="#admonition-available-properties"></a>
+</div>
+<div>
 <ul>
-<li><code>channel</code> - The channel that this invite is for.</li>
-<li><code>creationDate</code> - The creation date of this invite.</li>
-<li><code>inviter</code> - The ID of the user who created this invite.</li>
-<li><code>isTemporary</code> - Whether or not this invite is temporary.</li>
-<li><code>uses</code> - How many times this invite has been used.</li>
+<li><code>uses</code> — How many times this invite has been used.</li>
+<li><code>channel</code> — The ID of the channel that this invite is for.</li>
+<li><code>creationDate</code> — The creation date of this invite.</li>
+<li><code>inviter</code> — The ID of the user who created this invite.</li>
+<li><code>isTemporary</code> — Checks whether this invite grants temporary membership (<code>true</code> or <code>false</code>).</li>
+<li><code>maxUses</code> — The maximum number of times this invite can be used (<code>0</code> if unlimited).</li>
+<li><code>maxAge</code> — The duration (in seconds) before the invite expires (<code>0</code> if it never expires).</li>
+<li><code>expiresAt</code> — The expiration timestamp in Unix seconds (empty if the invite never expires).</li>
+<li><code>guildID</code> — The ID of the server this invite belongs to.</li>
+<li><code>memberCount</code> — The approximate total number of members in the server.</li>
 </ul>
-</li>
-</ul>
-<h2 id="example"><a class="header" href="#example">Example</a></h2>
-<pre><code>$nomention
-$argsCheck[&gt;1;Please provide a valid invite code!]
+</div>
+</div>
+## Example
+```
+$nomention
+$argsCheck[>1;Please provide a valid invite code!]
 $title[Invite Info]
 $description[Uses: $getInviteInfo[$message;uses]
 Channel: $getInviteInfo[$message;channel]
@@ -220,7 +235,7 @@ Date: $getInviteInfo[$message;creationDate]
 Inviter: $getInviteInfo[$message;inviter]
 Temporary: $getInviteInfo[$message;isTemporary]]
 $color[#673ab7]
-</code></pre>
+```
 <p><img src="https://user-images.githubusercontent.com/69215413/122654170-88880280-d117-11eb-9123-947b48354ab6.png" alt="Example" /></p>
 
             </main>
