@@ -16,7 +16,7 @@ $getEmbedData[Channel ID;Message ID;Embed index;Embed property (title/descriptio
   - `footer` - The footer of the embed.
   - `color` - The color border hex of the embed.
   - `image` - The image of the embed.
-  - `timestamp` - The timestamp of the embed.
+  - `timestamp` - The date of the embed.
 
 ## Example
 ```
