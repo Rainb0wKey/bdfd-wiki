@@ -195,7 +195,7 @@
                 <h1 id="webhooksend"><a class="header" href="#webhooksend">$webhookSend</a></h1>
 <p>Sends message as the webhook.</p>
 <h2 id="syntax"><a class="header" href="#syntax">Syntax</a></h2>
-<pre><code>$webhookSend[Webhook URL;(Content;Title;Title URL;Description;Color hex;Author;Author icon URL;Footer;Footer icon URL;Thumbnail URL;Image URL;Add timestamp?)]
+<pre><code>$webhookSend[Webhook URL;(Content;Title;Title URL;Description;Color hex;Author;Author icon URL;Footer;Footer icon URL;Thumbnail URL;Image URL;Add timestamp?;Thread ID;Post title;Return webhook ID?)]
 </code></pre>
 <h3 id="parameters"><a class="header" href="#parameters">Parameters</a></h3>
 <ul>
@@ -238,6 +238,15 @@
 <li>
 <p><code>Add timestamp?</code> <code>(Type: Bool || Flag: Vacantable)</code>: Adds a timestamp to the footer.</p>
 </li>
+<li>
+<p><code>Thread ID</code> <code>(Type: Snowflake || Flag: Optional)</code>: Sends the message into the specified thread or forum post within the webhook’s channel.</p>
+</li>
+<li>
+<p><code>Post title</code> <code>(Type: String || Flag: Optional)</code>: Creates a new forum or media post with this title (only works if the webhook belongs to a forum or media channel).</p>
+</li>
+<li>
+<p><code>Return webhook ID?</code> <code>(Type: Bool || Flag: Optional)</code>: Sends the message immediately and returns its message ID instead of waiting until the end of the command.</p>
+</li>
 </ul>
 <h2 id="example"><a class="header" href="#example">Example</a></h2>
 <pre><code>$nomention
@@ -245,12 +254,12 @@ $var[webhook;$webhookCreate[$channelID;Test webhook]]
 $webhookSend[$var[webhook];I'm the best webhook;Title;;It's a description!;#673ab7;;;;;;false]
 </code></pre>
 <discord-messages>
-    <discord-message avatar="https://cdn.discordapp.com/avatars/803569638084313098/1c0a70609cdd326f9265bb2040e83b7e.png" author="RainbowKey" role-color="#E67E22">
+    <discord-message author="RainbowKey" role-color="#E67E22" avatar="https://cdn.discordapp.com/avatars/803569638084313098/1c0a70609cdd326f9265bb2040e83b7e.png">
         !example
     </discord-message>
-    <discord-message verified author="Test webhook" role-color="#fff" bot>
+    <discord-message verified bot role-color="#fff" author="Test webhook">
         I'm the best webhook
-        <discord-embed slot="embeds" embed-title="Title" color="#673ab7">
+        <discord-embed color="#673ab7" slot="embeds" embed-title="Title">
             <discord-embed-description slot="description">
                 It's a description!
             </discord-embed-description>
