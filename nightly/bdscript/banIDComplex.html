@@ -195,7 +195,7 @@
                 <h1 id="banid"><a class="header" href="#banid">$banID[]</a></h1>
 <p>Bans a user using their ID.</p>
 <h2 id="syntax"><a class="header" href="#syntax">Syntax</a></h2>
-<pre><code>$banID[Reason;(User ID)]
+<pre><code>$banID[Reason;(User ID;Message delete duration)]
 </code></pre>
 <h3 id="parameters"><a class="header" href="#parameters">Parameters</a></h3>
 <ul>
@@ -214,6 +214,7 @@
 </div>
 <ul>
 <li><code>User ID</code> <code>(Type: Snowflake || Flag: Vacantable)</code>: The user to ban. If empty, the ID will be taken from the last part of the author’s message.</li>
+<li><code>Message delete duration</code> <code>(Type: Duration || Flag: Optional)</code>: How much of the user’s recent message history to delete (up to <code>7d</code>, e.g., <code>1h</code>, <code>2d</code>; plain numbers are treated as seconds, and <code>0</code> deletes nothing). Defaults to <code>1d</code> if left empty.</li>
 </ul>
 <h2 id="example"><a class="header" href="#example">Example</a></h2>
 <pre><code>$nomention
@@ -224,7 +225,7 @@ $banID[$noMentionMessage;$mentioned[1]]
     <discord-message avatar="https://cdn.discordapp.com/avatars/803569638084313098/1c0a70609cdd326f9265bb2040e83b7e.png" role-color="#E67E22" author="RainbowKey">
         !example 854665455527526421 Hello!
     </discord-message>
-    <discord-message role-color="#378afa" verified bot avatar="https://cdn.discordapp.com/avatars/1009018156494368798/612acd98b01ab110615a2524ee2b6360.png" author="BDFD Support">
+    <discord-message author="BDFD Support" bot avatar="https://cdn.discordapp.com/avatars/1009018156494368798/612acd98b01ab110615a2524ee2b6360.png" verified role-color="#378afa">
         <discord-mention>Chilli</discord-mention> was banned!
     </discord-message>
     <discord-system-message type="leave">
