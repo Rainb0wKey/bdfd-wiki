@@ -28,7 +28,7 @@ Members with this role: $roleMembersList[$roleID[$message];, ;username]
   username: RainbowKey
   color: "#E67E22"
   content: |
-    !example
+    !example Staff
 - user_id: 1009018156494368798
   username: BDFD Support
   color: "#378afa"
@@ -36,4 +36,8 @@ Members with this role: $roleMembersList[$roleID[$message];, ;username]
   verified: true
   content: |
     Members with this role: rainbow_key, kubastick
+```
+
+```admonish question title="What is this?"
+How [`$roleID[]`](./roleID.md) and [`$message`](./message.md) work?
 ```
