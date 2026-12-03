@@ -20,7 +20,7 @@ Use [`$getBanReason[]`](./getBanReason.md) to get the ban reason.
 ```
 $nomention
 <@$mentioned[1]> was banned!
-$banID[$noMentionMessage;$mentioned[1]]
+$banID[$noMentionMessage;$mentioned[1];0]
 ```
 
 ``` discord yaml
