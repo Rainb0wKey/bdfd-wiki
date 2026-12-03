@@ -1,13 +1,22 @@
 # $sqrt
 Returns the square root of the specified number.
 
+```admonish warning
+The input number cannot be negative (must be `0` or greater).
+```
+
 ## Syntax
 ```
-$sqrt[Number]
+$sqrt[Number;(Decimals)]
 ```
 
 ### Parameters
-- `Number` `(Type: Integer, Float || Flag: Required)`: The number greater than or equal to 0.
+- `Number` `(Type: Integer, Float || Flag: Required)`: The number to calculate the square root of.
+- `Decimals` `(Type: Integer || Flag: Optional)`: The number of decimal places to return (must be between `0` and `10`). If left empty, the result is rounded to a whole number.
+
+```admonish tip
+You can also use [`$enableDecimals[]`](./enableDecimals.md) if you don't specify the `Decimals` parameter.
+```
 
 ## Example
 ```
