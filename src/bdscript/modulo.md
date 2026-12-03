@@ -7,8 +7,8 @@ $modulo[A;B]
 ```
 
 ### Parameters 
-- `A` `(Type: Integer || Flag: Required)`: The dividend.
-- `B` `(Type: Integer || Flag: Required)`: The divisor.
+- `A` `(Type: Integer, Float || Flag: Required)`: The dividend.
+- `B` `(Type: Integer, Float || Flag: Required)`: The divisor.
 
 ## Example
 ```
