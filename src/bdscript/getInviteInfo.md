@@ -22,6 +22,7 @@ $getInviteInfo[Invite;Invite property]
 - `guildID` — The ID of the server this invite belongs to.
 - `memberCount` — The approximate total number of members in the server.
 ```
+
 ## Example
 ```
 $nomention
