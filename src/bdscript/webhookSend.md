@@ -3,7 +3,7 @@ Sends message as the webhook.
 
 ## Syntax
 ```
-$webhookSend[Webhook URL;(Content;Title;Title URL;Description;Color hex;Author;Author icon URL;Footer;Footer icon URL;Thumbnail URL;Image URL;Add timestamp?)]
+$webhookSend[Webhook URL;(Content;Title;Title URL;Description;Color hex;Author;Author icon URL;Footer;Footer icon URL;Thumbnail URL;Image URL;Add timestamp?;Thread ID;Post title;Return webhook ID?)]
 ```
 
 ### Parameters
@@ -21,6 +21,9 @@ $webhookSend[Webhook URL;(Content;Title;Title URL;Description;Color hex;Author;A
 - `Thumbnail` `(Type: URL || Flag: Vacantable)`: The image to set as the thumbnail.
 - `Image` `(Type: URL || Flag: Vacantable)`: The image that appears above the footer.
 - `Add timestamp?` `(Type: Bool || Flag: Vacantable)`: Adds a timestamp to the footer.
+- `Thread ID` `(Type: Snowflake || Flag: Optional)`: Sends the message into the specified thread or forum post within the webhook's channel.
+- `Post title` `(Type: String || Flag: Optional)`: Creates a new forum or media post with this title (only works if the webhook belongs to a forum or media channel).
+- `Return webhook ID?` `(Type: Bool || Flag: Optional)`: Sends the message immediately and returns its message ID instead of waiting until the end of the command.
 
 ## Example
 ```
