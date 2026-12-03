@@ -3,7 +3,7 @@ Creates a new thread in the provided channel.
 
 ## Syntax
 ```
-$startThread[Thread name;Channel ID;Message ID;(Archive duration;Return thread ID?)]
+$startThread[Thread name;Channel ID;Message ID;(Archive duration;Return thread ID?;Private?;Invitable?)]
 ```
 
 ```admonish info
@@ -17,6 +17,8 @@ Required permissions that the bot must have for this function to work properly:
 - `Message ID` `(Type: Snowflake || Flag: Emptiable)`: The message from which the thread will be created. Can be left empty.
 - `Archive duration` `(Type: Integer || Flag: Optional)`: The [archive duration](#archive-duration) after which the thread will be auto-archived due to inactivity. Defaults to `60`.
 - `Return thread ID?` `(Type: Bool || Flag: Optional)`: Whether to return the thread channel ID or not. Defaults to `no`.
+- `Private?` `(Type: Bool || Flag: Optional)`: Whether to create a private thread visible only to invited members and moderators (`yes` or `no`, defaults to `no`). Cannot be used with a `Message ID`.
+- `Invitable?` `(Type: Bool || Flag: Optional)`: Whether non-moderators can invite other members to the private thread (`yes` or `no`, defaults to `yes`).
 
 ### Archive Duration
 `60` - 1 Hour\
