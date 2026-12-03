@@ -3,12 +3,13 @@ Separates the thousands in a number.
 
 ## Syntax
 ```
-$numberSeparator[Number;(Separator)]
+$numberSeparator[Number;(Separator;Decimal separator)]
 ```
 
-### Parameters 
-- `Number` `(Type: Integer || Flag: Required)`: The number to apply the separator to.
-- `Separator` `(Type: String || Flag: Vacantable)`: The separator between each thousand. The default is `,`.
+### Parameters
+- `Number` `(Type: Integer, Float || Flag: Required)`: The number to apply the separator to.
+- `Separator` `(Type: String || Flag: Optional)`: The separator between each thousand (defaults to `,`).
+- `Decimal separator` `(Type: String || Flag: Optional)`: The separator used for decimal numbers (defaults to `.`).
 
 ## Example
 ```
