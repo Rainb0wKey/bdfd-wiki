@@ -3,7 +3,7 @@ Bans a user using their ID.
 
 ## Syntax
 ```
-$banID[Reason;(User ID)]
+$banID[Reason;(User ID;Message delete duration)]
 ```
 
 ### Parameters
@@ -14,6 +14,7 @@ Use [`$getBanReason[]`](./getBanReason.md) to get the ban reason.
 ```
 
 - `User ID` `(Type: Snowflake || Flag: Vacantable)`: The user to ban. If empty, the ID will be taken from the last part of the author's message.
+- `Message delete duration` `(Type: Duration || Flag: Optional)`: How much of the user's recent message history to delete (up to `7d`, e.g., `1h`, `2d`; plain numbers are treated as seconds, and `0` deletes nothing). Defaults to `1d` if left empty.
 
 ## Example
 ```
