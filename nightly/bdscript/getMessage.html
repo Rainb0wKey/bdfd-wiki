@@ -201,15 +201,36 @@
 <ul>
 <li><code>Channel ID</code> <code>(Type: Snowflake || Flag: Required)</code>: The channel that this message belongs to.</li>
 <li><code>Message ID</code> <code>(Type: Snowflake || Flag: Required)</code>: The message to get the data from.</li>
-<li><code>Property</code> <code>(Type: Enum || Flag: Optional)</code>: The message data to get. The default is <code>content</code>. Message properties:
+<li><code>Property</code> <code>(Type: Enum || Flag: Optional)</code>: The message data to get. The default is <code>content</code>.</li>
+</ul>
+<div id="admonition-available-properties" class="admonition admonish-info" role="note" aria-labelledby="admonition-available-properties-title">
+<div class="admonition-title">
+<div id="admonition-available-properties-title">
+<p>Available Properties</p>
+</div>
+<a class="admonition-anchor-link" href="#admonition-available-properties"></a>
+</div>
+<div>
 <ul>
-<li><code>content</code> - The content of this message.</li>
-<li><code>authorID</code> - The ID of the message author.</li>
-<li><code>username</code> - The username of the message author.</li>
-<li><code>avatar</code> - The avatar of the message author.</li>
+<li><code>content</code> — The text content of the message.</li>
+<li><code>authorID</code> — The ID of the message author.</li>
+<li><code>username</code> — The username of the message author.</li>
+<li><code>avatar</code> — The avatar URL of the message author.</li>
+<li><code>timestamp</code> — The Unix timestamp (in seconds) when the message was sent.</li>
+<li><code>editedTimestamp</code> — The Unix timestamp (in seconds) when the message was last edited (empty if never edited).</li>
+<li><code>type</code> — The type of the message</li>
+<li><code>flags</code> — The message flags bitfield.</li>
+<li><code>pinned</code> — Checks if the message is pinned (<code>true</code> or <code>false</code>).</li>
+<li><code>referenceID</code> — The ID of the referenced message (if the message is a reply or forward).</li>
+<li><code>threadID</code> — The ID of the thread started from this message (if any).</li>
+<li><code>webhookID</code> — The ID of the webhook that sent the message (if sent by a webhook).</li>
+<li><code>attachmentCount</code> — The number of attachments in the message.</li>
+<li><code>embedCount</code> — The number of embeds in the message.</li>
+<li><code>stickerIDs</code> — A list of sticker IDs attached to the message (separated by <code>, </code>).</li>
+<li><code>isForwarded</code> — Checks if the message is a forwarded message (<code>true</code> or <code>false</code>).</li>
 </ul>
-</li>
-</ul>
+</div>
+</div>
 <h2 id="example"><a class="header" href="#example">Example</a></h2>
 <pre><code>$nomention
 $argsCheck[&gt;2;Please provide a channel and message ID! Usage: `!quote (channel) (messageID)`]
