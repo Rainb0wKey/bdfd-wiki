@@ -195,19 +195,51 @@
                 <h1 id="getreactions"><a class="header" href="#getreactions">$getReactions</a></h1>
 <p>Returns a list of users who reacted to a message.</p>
 <h2 id="syntax"><a class="header" href="#syntax">Syntax</a></h2>
-<pre><code>$getReactions[Channel ID;Message ID;Separator;Emoji]
+<pre><code>$getReactions[Channel ID;Message ID;Separator;Emoji;(Type)]
 </code></pre>
 <h3 id="parameters"><a class="header" href="#parameters">Parameters</a></h3>
 <ul>
 <li><code>Channel ID</code> <code>(Type: Snowflake || Flag: Required)</code>: The channel that the message belongs to.</li>
 <li><code>Message ID</code> <code>(Type: Snowflake || Flag: Required)</code>: The message to get the user-reactions from.</li>
 <li><code>Separator</code> <code>(Type: String || Flag: Required)</code>: The separator between each user.</li>
-<li><code>Emoji</code> <code>(Type: Emoji || Flag: Required)</code>: The emoji to get the user’s reactions for.</li>
+<li><code>Emoji</code> <code>(Type: Emoji || Flag: Required)</code>: The emoji to get the user reactions for.</li>
 </ul>
-<h2 id="example"><a class="header" href="#example">Example</a></h2>
-<pre><code>$nomention
-$getReactions[2394734883474774;38483494328934989;, ;&lt;:tip:3943484884834848483&gt;]
-</code></pre>
+<div id="admonition-info" class="admonition admonish-info" role="note" aria-labelledby="admonition-info-title">
+<div class="admonition-title">
+<div id="admonition-info-title">
+<p>Info</p>
+</div>
+<a class="admonition-anchor-link" href="#admonition-info"></a>
+</div>
+<div>
+<ul>
+<li>For custom Discord emojis, use the emoji mention: <code>&lt;:EMOJI_NAME:EMOJI_ID&gt;</code></li>
+<li>For Unicode emojis, you can just use the emoji itself (for example: 👋).</li>
+</ul>
+</div>
+</div>
+<ul>
+<li><code>Type</code> <code>(Type: Enum || Flag: Optional)</code>: The type of reactions to retrieve (defaults to <code>normal</code>).</li>
+</ul>
+<div id="admonition-available-types" class="admonition admonish-info" role="note" aria-labelledby="admonition-available-types-title">
+<div class="admonition-title">
+<div id="admonition-available-types-title">
+<p>Available Types</p>
+</div>
+<a class="admonition-anchor-link" href="#admonition-available-types"></a>
+</div>
+<div>
+<ul>
+<li><code>normal</code> — Retrieves users who left standard reactions.</li>
+<li><code>burst</code> — Retrieves users who left super reactions.</li>
+</ul>
+</div>
+</div>
+## Example
+```
+$nomention
+$getReactions[2394734883474774;38483494328934989;, ;<:tip:3943484884834848483>]
+```
 <p><img src="https://user-images.githubusercontent.com/69215413/123293801-488f9980-d4e2-11eb-9a1b-241c4b51f845.png" alt="example" /></p>
 
             </main>

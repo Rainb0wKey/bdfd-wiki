@@ -195,7 +195,7 @@
                 <h1 id="startthread"><a class="header" href="#startthread">$startThread</a></h1>
 <p>Creates a new thread in the provided channel.</p>
 <h2 id="syntax"><a class="header" href="#syntax">Syntax</a></h2>
-<pre><code>$startThread[Thread name;Channel ID;Message ID;(Archive duration;Return thread ID?)]
+<pre><code>$startThread[Thread name;Channel ID;Message ID;(Archive duration;Return thread ID?;Private?;Invitable?)]
 </code></pre>
 <div id="admonition-info" class="admonition admonish-info" role="note" aria-labelledby="admonition-info-title">
 <div class="admonition-title">
@@ -218,6 +218,8 @@
 <li><code>Message ID</code> <code>(Type: Snowflake || Flag: Emptiable)</code>: The message from which the thread will be created. Can be left empty.</li>
 <li><code>Archive duration</code> <code>(Type: Integer || Flag: Optional)</code>: The <a href="#archive-duration">archive duration</a> after which the thread will be auto-archived due to inactivity. Defaults to <code>60</code>.</li>
 <li><code>Return thread ID?</code> <code>(Type: Bool || Flag: Optional)</code>: Whether to return the thread channel ID or not. Defaults to <code>no</code>.</li>
+<li><code>Private?</code> <code>(Type: Bool || Flag: Optional)</code>: Whether to create a private thread visible only to invited members and moderators (<code>yes</code> or <code>no</code>, defaults to <code>no</code>). Cannot be used with a <code>Message ID</code>.</li>
+<li><code>Invitable?</code> <code>(Type: Bool || Flag: Optional)</code>: Whether non-moderators can invite other members to the private thread (<code>yes</code> or <code>no</code>, defaults to <code>yes</code>).</li>
 </ul>
 <h3 id="archive-duration"><a class="header" href="#archive-duration">Archive Duration</a></h3>
 <p><code>60</code> - 1 Hour<br />
@@ -235,7 +237,7 @@ I created a new thread! &lt;#$startThread[Cool Thread;$channelID;;1440;yes]&gt;
     <discord-system-message type="thread">
         <i style="color: #378afa">BDFD Support</i> Started a thread: <i style="color: white">Cool Thread</i>. See all <i style="color: white">threads</i>.
     </discord-system-message>
-    <discord-message author="BDFD Support" role-color="#378afa" avatar="https://cdn.discordapp.com/avatars/1009018156494368798/612acd98b01ab110615a2524ee2b6360.png" bot verified>
+    <discord-message author="BDFD Support" verified avatar="https://cdn.discordapp.com/avatars/1009018156494368798/612acd98b01ab110615a2524ee2b6360.png" role-color="#378afa" bot>
         I created a new thread! <discord-mention type="channel">Cool Thread</discord-mention>
     </discord-message>
 </discord-messages>
