@@ -3,18 +3,25 @@ Returns information about the provided invite code.
 
 ## Syntax
 ```
-$getInviteInfo[Invite code;Invite property]
+$getInviteInfo[Invite;Invite property]
 ```
 
 ### Parameters
-- `Invite code` `(Type: String || Flag: Required)`: The invite code to get info about.
+- `Invite` `(Type: String || Flag: Required)`: The invite code or full invite URL to get information about.
 - `Invite property` `(Type: Enum || Flag: Required)`: The information to get about this invite. Invite properties:
-  - `channel` - The channel that this invite is for.
-  - `creationDate` - The creation date of this invite.
-  - `inviter` - The ID of the user who created this invite.
-  - `isTemporary` - Whether or not this invite is temporary.
-  - `uses` - How many times this invite has been used.
 
+```admonish info title="Available Properties"
+- `uses` — How many times this invite has been used.
+- `channel` — The ID of the channel that this invite is for.
+- `creationDate` — The creation date of this invite.
+- `inviter` — The ID of the user who created this invite.
+- `isTemporary` — Checks whether this invite grants temporary membership (`true` or `false`).
+- `maxUses` — The maximum number of times this invite can be used (`0` if unlimited).
+- `maxAge` — The duration (in seconds) before the invite expires (`0` if it never expires).
+- `expiresAt` — The expiration timestamp in Unix seconds (empty if the invite never expires).
+- `guildID` — The ID of the server this invite belongs to.
+- `memberCount` — The approximate total number of members in the server.
+```
 ## Example
 ```
 $nomention
