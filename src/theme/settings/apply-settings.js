@@ -17,14 +17,6 @@ function createObjectInfo() {
   }
 }
 
-// Example "Today at"
-function removeTimestamp() {
-  const timestamps = document.querySelectorAll('.discord-message-timestamp');
-  timestamps.forEach(timestamp => {
-    timestamp.remove();
-  });
-}
-
 // Next & Prev function
 function enhanceNavigationSimple() {
   const navWrapper = document.querySelector('.nav-wrapper');
@@ -211,6 +203,7 @@ async function createAndUpdateLastEdit() {
       pagePath = currentPath.substring(nightlyIndex);
     } else {
       pagePath = currentPath.startsWith('/') ? currentPath.substring(1) : currentPath;
+      pagePath = pagePath.replace(/^bdfd-wiki\//, '');
     }
 
     if (!pagePath || pagePath === '' || pagePath === 'index.html') {
