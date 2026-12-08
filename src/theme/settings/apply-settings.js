@@ -528,7 +528,6 @@ function setDiscordTheme(colorId) {
           });
         }
 
-        removeTimestamp();
       }
     }
   };
