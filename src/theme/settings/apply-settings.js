@@ -223,7 +223,7 @@ async function createAndUpdateLastEdit() {
       }
     }
 
-    const owner = 'Rainb0wKey';
+    const owner = 'NilPointer-Software';
     const repo = 'bdfd-wiki';
     const apiUrl = `https://api.github.com/repos/${owner}/${repo}/commits?path=${encodeURIComponent(pagePath)}&per_page=1`;
     const response = await fetch(apiUrl);
