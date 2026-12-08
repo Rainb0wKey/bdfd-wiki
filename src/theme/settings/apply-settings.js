@@ -263,8 +263,9 @@ function createEditBlock(formattedDate, authorName, avatarUrl, pagePath) {
   
   const owner = 'NilPointer-Software';
   const repo = 'bdfd-wiki';
-  const editUrl = `https://github.com/${owner}/${repo}/edit/dev/${encodeURIComponent(pagePath)}`;
-  
+  const encodedPath = pagePath.split('/').map(encodeURIComponent).join('/');
+  const editUrl = `https://github.com{owner}/${repo}/edit/dev/${encodedPath}`;
+
   // Create elements using DOM methods instead of innerHTML
   const editInfo = document.createElement('div');
   editInfo.className = 'edit-info';
@@ -326,8 +327,9 @@ function createFallbackBlock(pagePath = '') {
   
   const owner = 'NilPointer-Software';
   const repo = 'bdfd-wiki';
-  const editUrl = pagePath ? `https://github.com/${owner}/${repo}/edit/dev/${encodeURIComponent(pagePath)}` : '#';
-  
+  const encodedPath = pagePath ? pagePath.split('/').map(encodeURIComponent).join('/') : '';
+  const editUrl = encodedPath ? `https://github.com{owner}/${repo}/edit/dev/${encodedPath}` : '#';
+
   // Create elements using DOM methods
   const editInfo = document.createElement('div');
   editInfo.className = 'edit-info';
