@@ -581,7 +581,7 @@ function applySettings() {
   
   const currentPath = window.location.pathname;
   const currentHref = window.location.href;
-  const owner = 'Rainb0wKey';
+  const owner = 'bdfd-tool';
   const ghPagesBase = `https://${owner}.github.io/`;
 
   if (currentPath.includes('/tools/') && !currentHref.includes(`${owner}.github.io`)) {
