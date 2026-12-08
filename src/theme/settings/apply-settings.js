@@ -191,6 +191,8 @@ function formatFunctionName(fileName, href, category = null) {
 
 // Last edited
 async function createAndUpdateLastEdit() {
+  let pagePath = '';
+  
   try {
     const currentPath = window.location.pathname;
     const allowedPaths = ['premium', 'bdscript', 'guides', 'resources', 'flowchart', 'callbacks'];
@@ -205,7 +207,6 @@ async function createAndUpdateLastEdit() {
     }
     
     if (!shouldAddBlock) return;
-    let pagePath = '';
 
     if (currentPath.includes('/nightly/')) {
       const nightlyIndex = currentPath.indexOf('/nightly/') + 8;
@@ -259,7 +260,7 @@ async function createAndUpdateLastEdit() {
     }
   } catch (error) {
     console.error('Error loading last edit data:', error);
-    createFallbackBlock();
+    createFallbackBlock(pagePath);
   }
 }
 
