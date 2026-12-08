@@ -267,7 +267,7 @@ function createEditBlock(formattedDate, authorName, avatarUrl, pagePath) {
   const container = document.createElement('div');
   container.className = 'last_file_edit';
   
-  const owner = 'Rainb0wKey';
+  const owner = 'NilPointer-Software';
   const repo = 'bdfd-wiki';
   const editUrl = `https://github.com/${owner}/${repo}/edit/dev/${encodeURIComponent(pagePath)}`;
   
@@ -330,7 +330,7 @@ function createFallbackBlock(pagePath = '') {
   const container = document.createElement('div');
   container.className = 'last_file_edit';
   
-  const owner = 'Rainb0wKey';
+  const owner = 'NilPointer-Software';
   const repo = 'bdfd-wiki';
   const editUrl = pagePath ? `https://github.com/${owner}/${repo}/edit/dev/${encodeURIComponent(pagePath)}` : '#';
   
