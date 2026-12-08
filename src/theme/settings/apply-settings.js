@@ -209,7 +209,7 @@ async function createAndUpdateLastEdit() {
     if (!shouldAddBlock) return;
 
     if (currentPath.includes('/nightly/')) {
-      const nightlyIndex = currentPath.indexOf('/nightly/') + 8;
+      const nightlyIndex = currentPath.indexOf('/nightly/') + 9;
       pagePath = currentPath.substring(nightlyIndex);
     } else {
       pagePath = currentPath.startsWith('/') ? currentPath.substring(1) : currentPath;
