@@ -581,36 +581,32 @@ function applySettings() {
     }
   });
   
-  const currentPath = window.location.pathname;
-  const currentHref = window.location.href;
-  const owner = 'bdfd-tool';
-  const ghPagesBase = `https://${owner}.github.io/`;
+    const currentPath = window.location.pathname;
+    const currentHref = window.location.href;
+    const owner = 'bdfd-tool';
+    const ghPagesBase = `https://${owner}.github.io`;
 
-  if (currentPath.includes('/tools/') && !currentHref.includes(`${owner}.github.io`)) {
-    const fileName = currentPath.split('/').pop();
-    window.location.replace(ghPagesBase + fileName);
-  }
-  else if (currentPath.includes('/terms.html') || currentHref.includes('terms.html')) {
-    window.location.replace('https://botdesignerdiscord.com');
-  }
-  else {
-    const allLinks = document.querySelectorAll('a[href]');
-    
-    allLinks.forEach(link => {
-      const href = link.getAttribute('href');
-      
-      if (href) {
-        if (href.indexOf('../tools/') === 0) {
-          const newHref = ghPagesBase + href.substring(9);
-          link.setAttribute('href', newHref);
-        }
-        
-        if (href.includes('terms.html')) {
-          link.setAttribute('href', 'https://botdesignerdiscord.com');
-        }
-      }
-    });
-  }
+    if (currentPath.includes('/tools/') && !currentHref.includes(`${owner}.github.io`)) {
+        window.location.replace(ghPagesBase + currentPath);
+    }
+    else if (currentPath.includes('/terms.html') || currentHref.includes('terms.html')) {
+        window.location.replace('https://botdesignerdiscord.com');
+    }
+    else {
+        const allLinks = document.querySelectorAll('a[href]');
+        allLinks.forEach(link => {
+            const href = link.getAttribute('href');
+            if (href) {
+                if (href.indexOf('../tools/') === 0) {
+                    const newHref = ghPagesBase + '/bdfd-wiki' + href.substring(2);
+                    link.setAttribute('href', newHref);
+                }
+                if (href.includes('terms.html')) {
+                    link.setAttribute('href', 'https://botdesignerdiscord.com');
+                }
+            }
+        });
+    }
   
   setDiscordTheme(data["discord-example-theme"]);
 }
