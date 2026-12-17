@@ -920,7 +920,7 @@ code.hljs:not(.discord-message code) {
 .line-numbers {
     background: #2d2d2d;
     color: #858585;
-    padding: 0.5em 0.25em;
+    padding: 0.4em 0.25em;
     text-align: right;
     user-select: none;
 	-webkit-user-select: none;
@@ -941,7 +941,7 @@ code.hljs:not(.discord-message code) {
 
 .code-content {
     flex: 1;
-    padding: 0.5em 0.75em;
+    padding: 0.4em 0.75em;
     overflow-x: auto;
     white-space: pre;
     tab-size: 4;
