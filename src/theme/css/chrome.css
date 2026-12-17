@@ -1055,7 +1055,7 @@ pre:hover > .buttons {
 pre > .buttons {
 	position: absolute;
 	z-index: 100;
-	top: -3px;
+	top: -2px;
 	right: -6px;
 	margin: 3px;
 	padding: 1px;
